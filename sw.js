@@ -1,4 +1,4 @@
-const CACHE_NAME = 'more-v9.4.1';
+const CACHE_NAME = 'more-v10.1.6';
 
 const CORE_ASSETS = [
     './',
@@ -9,7 +9,7 @@ const CORE_ASSETS = [
     'https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js',
     'https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js',
     'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css',
-    'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Syne:wght@700;800&display=swap'
+    'https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Syne:wght@700;800&display=swap'
 ];
 
 const OPTIONAL_ASSETS = [
