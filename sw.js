@@ -1,4 +1,4 @@
-const CACHE_NAME = 'more-v10.1.6';
+const CACHE_NAME = 'more-v10.1.7';
 
 const CORE_ASSETS = [
     './',
